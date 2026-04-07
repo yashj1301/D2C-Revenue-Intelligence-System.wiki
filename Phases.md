@@ -15,7 +15,7 @@ Overview of all 7 project phases. Each phase links to its detailed README in the
 ---
 
 ## Phase 1 — Synthetic Data Across Real Platforms
-→ [README](https://github.com/yashj1301/d2c-revenue-intelligence/blob/main/phase1_data/README.md)
+→ [README](https://github.com/yashj1301/D2C-Revenue-Intelligence-System/blob/main/phase1_data/Readme.md)
 
 **Goal:** Experience the real client mess before building the fix. Data lives in real platforms — not clean CSVs.
 
