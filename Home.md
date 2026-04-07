@@ -7,7 +7,7 @@ By Yash J. | Emerald Digital Systems
 
 | Section | What's Inside |
 |---|---|
-| [Libraries](/https://github.com/yashj1301/D2C-Revenue-Intelligence-System/wiki/Libraries) | Python libraries — what, why, trade-offs |
+| [Libraries](/yashj1301/D2C-Revenue-Intelligence-System/wiki/Libraries) | Python libraries — what, why, trade-offs |
 | [Functions](https://github.com/yashj1301/D2C-Revenue-Intelligence-System/wiki/Functions) | Every function documented |
 | [Databases](https://github.com/yashj1301/D2C-Revenue-Intelligence-System/wiki/Databases) | Shopify, BigQuery, Stripe — connection logic |
 | [Architecture/REST-vs-GraphQL](https://github.com/yashj1301/D2C-Revenue-Intelligence-System/wiki/Architecture#REST-vs-GraphQL) | Why REST now, GraphQL later |
